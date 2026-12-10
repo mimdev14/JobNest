@@ -167,7 +167,7 @@ STRIPE_WEBHOOK_SECRET=
 
 ## 14. Demo Credentials
 
-> ⚠️ Replace with real, working demo accounts before submitting.
+> Replace with real, working demo accounts before submitting.
 
 | Role | Email | Password |
 |---|---|---|
